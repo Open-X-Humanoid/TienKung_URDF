@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<robot name="tiangong3_0_V2_urdf">
+<robot name="tiangong3">
   <link name="pelvis">
     <inertial>
       <origin xyz="5.8e-05 0.000357 -0.054446" rpy="0 0 0" />
@@ -9,7 +9,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/pelvis.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/pelvis.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -18,7 +18,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/pelvis.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/pelvis.STL" />
       </geometry>
     </collision>
   </link>
@@ -31,7 +31,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -40,7 +40,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -60,7 +60,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_roll_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -69,7 +69,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_roll_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -89,7 +89,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_yaw_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -98,7 +98,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_yaw_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -118,7 +118,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/knee_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/knee_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -127,7 +127,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/knee_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/knee_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -147,7 +147,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -156,7 +156,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -176,7 +176,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_roll_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -185,7 +185,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_roll_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -205,7 +205,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -214,7 +214,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -234,7 +234,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_roll_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -243,7 +243,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_roll_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -263,7 +263,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_yaw_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -272,7 +272,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/hip_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/hip_yaw_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -292,7 +292,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/knee_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/knee_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -301,7 +301,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/knee_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/knee_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -321,7 +321,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -330,7 +330,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -350,7 +350,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_roll_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -359,7 +359,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/ankle_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/ankle_roll_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -379,7 +379,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/imu_waist_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/imu_waist_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -388,7 +388,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/imu_waist_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/imu_waist_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -407,7 +407,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_yaw_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_yaw_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -416,7 +416,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_yaw_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_yaw_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -436,7 +436,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_roll_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_roll_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -445,7 +445,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_roll_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_roll_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -465,7 +465,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_pitch_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_pitch_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -474,7 +474,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/waist_pitch_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/waist_pitch_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -494,7 +494,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/camera_body_front_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/camera_body_front_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -503,7 +503,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/camera_body_front_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/camera_body_front_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -522,7 +522,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/imu_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/imu_head_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -531,7 +531,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/imu_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/imu_head_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -550,7 +550,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/radar_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/radar_head_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -559,7 +559,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/radar_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/radar_head_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -578,7 +578,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/head_yaw_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/head_yaw_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -587,7 +587,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/head_yaw_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/head_yaw_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -607,7 +607,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/head_pitch_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/head_pitch_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -616,7 +616,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/head_pitch_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/head_pitch_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -636,7 +636,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/camera_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/camera_head_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -645,7 +645,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/camera_head_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/camera_head_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -664,7 +664,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -673,7 +673,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -693,7 +693,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_roll_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -702,7 +702,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_roll_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -722,7 +722,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_yaw_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -731,7 +731,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_yaw_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -751,7 +751,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -760,7 +760,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -780,7 +780,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_yaw_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -789,7 +789,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_yaw_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_yaw_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -809,7 +809,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_pitch_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -818,7 +818,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_pitch_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_pitch_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -838,7 +838,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_roll_l_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -847,7 +847,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_roll_l_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_roll_l_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -867,7 +867,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/left_tcp_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/left_tcp_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -876,7 +876,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/left_tcp_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/left_tcp_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -895,7 +895,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -904,7 +904,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -924,7 +924,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_roll_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -933,7 +933,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_roll_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -953,7 +953,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_yaw_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -962,7 +962,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/shoulder_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/shoulder_yaw_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -982,7 +982,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -991,7 +991,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -1011,7 +1011,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_yaw_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -1020,7 +1020,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/elbow_yaw_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/elbow_yaw_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -1040,7 +1040,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_pitch_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -1049,7 +1049,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_pitch_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_pitch_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -1069,7 +1069,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_roll_r_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -1078,7 +1078,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/wrist_roll_r_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/wrist_roll_r_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -1098,7 +1098,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/right_tcp_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/right_tcp_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -1107,7 +1107,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://tiangong3_0_V2_urdf/meshes/right_tcp_link.STL" />
+        <mesh filename="package://tiangong3_urdf/meshes/right_tcp_link.STL" />
       </geometry>
     </collision>
   </link>
