@@ -56,7 +56,7 @@ joint部分,joint命名,类型,轴向,关节下限(度),关节上限(度),速度
 ,waist_roll_joint,revolute,x,-25,25,132,150,,,,,,,,,,,,
 ,waist_pitch_joint,revolute,y,-30,50,132,150,,,,,,,,,,,,
 头,head_yaw_joint,revolute,z,-60,60,73,6.3,,,,,,,,,,,,
-,head_pitch_joint,revolute,y,-50,15,73,6.3,,,,,,,,,,,,
+,head_pitch_joint,revolute,y,-12.5,50,73,6.3,,,,,,,,,,,,
 左臂,shoulder_pitch_l_joint,revolute,y,-163,163,68.93,90,,,,,,,,,,,,
 ,shoulder_roll_l_joint,revolute,x,-11,191,68.93,90,,,,,,,,,,,,
 ,shoulder_yaw_l_joint,revolute,z,-163,163,109.39,50,,,,,,,,,,,,

@@ -625,7 +625,7 @@
     <parent link="head_yaw_link" />
     <child link="head_pitch_link" />
     <axis xyz="0 1 0" />
-    <limit lower="-0.8726646259971648" upper="0.2617993877991494" effort="6.3" velocity="7.644542123735163" />
+    <limit lower="-0.2181661564992912" upper="0.8726646259971648" effort="6.3" velocity="7.644542123735163" />
   </joint>
   <link name="camera_head_link">
     <inertial>
